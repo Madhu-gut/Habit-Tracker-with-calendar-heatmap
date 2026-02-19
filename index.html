@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker with Calendar Heatmap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Habit Tracker</h1>
+            <p class="subtitle">Track your daily habits and visualize your progress</p>
+        </header>
+
+        <main>
+            <section class="habit-input-section">
+                <form id="habitForm" class="habit-form">
+                    <input 
+                        type="text" 
+                        id="habitInput" 
+                        placeholder="Enter a new habit..." 
+                        required
+                        maxlength="50"
+                    >
+                    <button type="submit" class="add-btn">Add Habit</button>
+                </form>
+            </section>
+
+            <section class="habits-section">
+                <h2>My Habits</h2>
+                <div id="habitsList" class="habits-list">
+                    <!-- Habits will be rendered here -->
+                </div>
+            </section>
+
+            <section class="heatmap-section">
+                <div class="heatmap-header">
+                    <h2>Calendar Heatmap</h2>
+                    <div class="heatmap-legend">
+                        <span class="legend-item">
+                            <span class="legend-box less"></span> Less
+                        </span>
+                        <span class="legend-item">
+                            <span class="legend-box empty"></span>
+                        </span>
+                        <span class="legend-item">
+                            <span class="legend-box level-1"></span>
+                        </span>
+                        <span class="legend-item">
+                            <span class="legend-box level-2"></span>
+                        </span>
+                        <span class="legend-item">
+                            <span class="legend-box level-3"></span>
+                        </span>
+                        <span class="legend-item">
+                            <span class="legend-box level-4"></span> More
+                        </span>
+                    </div>
+                </div>
+                <div id="heatmap" class="heatmap">
+                    <!-- Calendar heatmap will be rendered here -->
+                </div>
+                <div class="heatmap-months" id="heatmapMonths">
+                    <!-- Month labels will be rendered here -->
+                </div>
+            </section>
+
+            <section class="stats-section">
+                <h2>Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalHabits">0</div>
+                        <div class="stat-label">Total Habits</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="currentStreak">0</div>
+                        <div class="stat-label">Current Streak</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="longestStreak">0</div>
+                        <div class="stat-label">Longest Streak</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="completionRate">0%</div>
+                        <div class="stat-label">Completion Rate</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
